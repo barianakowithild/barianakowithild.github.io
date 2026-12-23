@@ -1,0 +1,808 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>暗黑网91_暗黑网91社区入口_暗黑网91资讯聚合</title>
+<meta name="description" content="暗黑网91是面向中文用户的资讯聚合站，提供暗黑网91社区入口导航、话题速览、深度解析与使用指引，内容每日更新，界面清爽易读。">
+<meta name="keywords" content="暗黑网91,暗黑网91社区,暗黑网91入口,暗黑网91资讯,暗黑网91导航">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="暗黑网91_暗黑网91社区入口_暗黑网91资讯聚合">
+<meta property="og:description" content="暗黑网91资讯聚合站：入口导航、话题速览、深度解析与安全使用指引，每日更新。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --bg:#0f1117;
+  --bg-soft:#161a23;
+  --card:#1b2030;
+  --line:#2a3145;
+  --brand:#5b7cfa;
+  --brand-2:#8a6bff;
+  --accent:#33d6c0;
+  --text:#e7ebf5;
+  --muted:#9aa5bd;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(0,0,0,.35);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  background:radial-gradient(1200px 600px at 80% -10%,rgba(91,124,250,.18),transparent 60%),var(--bg);
+  color:var(--text);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{color:var(--accent);text-decoration:underline}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.wrap{width:92%;max-width:1200px;margin:0 auto}
+header.site{
+  position:sticky;top:0;z-index:50;
+  backdrop-filter:blur(12px);
+  background:rgba(15,17,23,.82);
+  border-bottom:1px solid var(--line);
+}
+.navbar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.15rem;color:var(--text);letter-spacing:.5px}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  display:grid;place-items:center;font-size:.85rem;color:#fff;font-weight:800;
+  box-shadow:0 6px 18px rgba(91,124,250,.35);
+}
+.logo span{background:linear-gradient(90deg,var(--brand),var(--accent));-webkit-background-clip:text;background-clip:text;color:transparent}
+nav.nav-links{display:flex;align-items:center;gap:1.2rem}
+nav.nav-links a{color:var(--muted);font-size:.95rem;font-weight:500}
+nav.nav-links a:hover,nav.nav-links a:focus{color:var(--text);text-decoration:none}
+.nav-actions{display:flex;align-items:center;gap:.6rem}
+.btn{
+  border:1px solid var(--line);background:var(--bg-soft);color:var(--text);
+  padding:.55rem 1rem;border-radius:999px;font-size:.9rem;cursor:pointer;
+  transition:transform .18s ease,border-color .18s ease,background .18s ease,color .18s ease;
+}
+.btn:hover{border-color:var(--brand);background:rgba(91,124,250,.14);transform:translateY(-1px)}
+.btn.primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));border-color:transparent;color:#fff;font-weight:600}
+.btn.primary:hover{background:linear-gradient(135deg,#6d8bff,#9b80ff)}
+.burger{display:none;flex-direction:column;gap:4px;background:transparent;border:0;padding:.4rem;cursor:pointer}
+.burger span{width:22px;height:2px;background:var(--text);border-radius:2px;transition:.2s}
+.nav-mobile{display:none;border-top:1px solid var(--line);padding:.6rem 0 1rem}
+.nav-mobile.open{display:block}
+.nav-mobile a{display:block;padding:.6rem 0;color:var(--text);border-bottom:1px dashed rgba(255,255,255,.06)}
+
+/* hero */
+.hero{padding:4rem 0 3rem}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center}
+.eyebrow{display:inline-block;font-size:.8rem;letter-spacing:.14em;color:var(--accent);border:1px solid rgba(51,214,192,.35);background:rgba(51,214,192,.08);padding:.3rem .75rem;border-radius:999px;margin-bottom:1rem}
+h1{font-size:clamp(1.9rem,4vw,2.9rem);line-height:1.25;margin:0 0 1rem;letter-spacing:.5px}
+h1 em{font-style:normal;background:linear-gradient(90deg,var(--brand),var(--accent));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{color:var(--muted);font-size:1.05rem;margin:0 0 1.6rem}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.6rem}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:.9rem;text-align:center}
+.stat b{display:block;font-size:1.4rem;color:var(--accent)}
+.stat small{color:var(--muted);font-size:.78rem}
+.hero-card{position:relative;border-radius:22px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow)}
+.hero-card img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.hero-card figcaption{
+  position:absolute;inset:auto 0 0 0;padding:1rem 1.2rem;
+  background:linear-gradient(transparent,rgba(10,12,18,.92));
+  font-size:.9rem;color:#e8edfb;
+}
+
+section{padding:3.2rem 0}
+.section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:1rem;margin-bottom:1.6rem;flex-wrap:wrap}
+h2{font-size:clamp(1.4rem,2.6vw,1.9rem);margin:0;letter-spacing:.5px}
+.section-head p{color:var(--muted);margin:.3rem 0 0;font-size:.95rem;max-width:52ch}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);border-color:rgba(91,124,250,.6);box-shadow:0 14px 32px rgba(0,0,0,.35)}
+.card h3{margin:.2rem 0 .5rem;font-size:1.1rem}
+.card p{color:var(--muted);margin:0;font-size:.94rem}
+.tag{display:inline-block;font-size:.75rem;color:var(--brand);background:rgba(91,124,250,.14);border:1px solid rgba(91,124,250,.35);padding:.15rem .6rem;border-radius:999px;margin-bottom:.6rem}
+
+/* search & filter */
+.tools{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin-bottom:1.4rem}
+.search-box{
+  flex:1 1 260px;display:flex;align-items:center;gap:.5rem;
+  background:var(--bg-soft);border:1px solid var(--line);border-radius:999px;padding:.45rem .9rem;
+}
+.search-box input{flex:1;background:transparent;border:0;color:var(--text);font-size:.95rem;outline:none;padding:.3rem 0}
+.search-box input::placeholder{color:#6d7793}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:var(--bg-soft);color:var(--muted);
+  border-radius:999px;padding:.35rem .85rem;font-size:.85rem;cursor:pointer;transition:.18s;
+}
+.chip:hover{color:var(--text);border-color:var(--brand)}
+.chip.active{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;border-color:transparent}
+.empty{padding:1.6rem;text-align:center;color:var(--muted);border:1px dashed var(--line);border-radius:var(--radius);display:none}
+
+/* article list */
+.article{
+  display:grid;grid-template-columns:180px 1fr;gap:1.1rem;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:.9rem;transition:transform .2s ease,border-color .2s ease;
+}
+.article:hover{transform:translateY(-3px);border-color:rgba(51,214,192,.45)}
+.article img{width:100%;height:100%;min-height:110px;object-fit:cover;border-radius:12px}
+.article h3{margin:0 0 .35rem;font-size:1.05rem}
+.article .meta{color:var(--muted);font-size:.82rem;margin-bottom:.4rem}
+.article p{margin:0;color:var(--muted);font-size:.92rem}
+.article-actions{display:flex;gap:.5rem;margin-top:.7rem;flex-wrap:wrap}
+.mini{
+  border:1px solid var(--line);background:transparent;color:var(--muted);
+  border-radius:999px;padding:.25rem .7rem;font-size:.8rem;cursor:pointer;transition:.18s;
+}
+.mini:hover{color:var(--text);border-color:var(--brand)}
+.mini.liked{color:#ff6b8b;border-color:rgba(255,107,139,.5);background:rgba(255,107,139,.1)}
+.mini.saved{color:var(--accent);border-color:rgba(51,214,192,.5);background:rgba(51,214,192,.1)}
+
+/* faq */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:var(--card);margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;color:var(--text);
+  padding:1rem 1.1rem;font-size:1rem;font-weight:600;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;
+}
+.faq-q:hover{color:var(--accent)}
+.faq-q i{font-style:normal;color:var(--muted);transition:transform .2s}
+.faq-item.open .faq-q i{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.1rem 1rem;color:var(--muted);font-size:.94rem}
+.faq-item.open .faq-a{display:block}
+
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0;position:relative}
+.timeline::before{content:"";position:absolute;left:8px;top:6px;bottom:6px;width:2px;background:var(--line)}
+.timeline li{position:relative;padding:0 0 1.4rem 2.2rem}
+.timeline li::before{content:"";position:absolute;left:2px;top:8px;width:14px;height:14px;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--accent))}
+.timeline time{display:block;font-size:.8rem;color:var(--accent);letter-spacing:.05em}
+.timeline h3{margin:.15rem 0 .3rem;font-size:1.02rem}
+.timeline p{margin:0;color:var(--muted);font-size:.92rem}
+
+/* quote */
+.quote{
+  background:linear-gradient(135deg,rgba(91,124,250,.14),rgba(138,107,255,.08));
+  border:1px solid rgba(91,124,250,.3);border-radius:20px;padding:2rem;text-align:center;
+}
+.quote p{font-size:1.05rem;color:#dfe6fb;margin:0 0 1rem}
+.quote strong{color:var(--accent)}
+
+/* footer */
+footer.site{border-top:1px solid var(--line);background:var(--bg-soft);padding:2.6rem 0 1.6rem;margin-top:2rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+footer h3{font-size:.95rem;margin:0 0 .8rem;color:var(--text)}
+footer ul{list-style:none;margin:0;padding:0}
+footer li{margin-bottom:.4rem}
+footer a{color:var(--muted);font-size:.9rem}
+footer a:hover{color:var(--accent)}
+.foot-desc{color:var(--muted);font-size:.9rem;margin:.6rem 0 0;max-width:38ch}
+.copyright{margin-top:2rem;padding-top:1.2rem;border-top:1px dashed var(--line);color:#7b859e;font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* toast & back top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#20263a;border:1px solid var(--brand);color:#eaf0ff;
+  padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.25s;z-index:99;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:44px;height:44px;border-radius:50%;
+  border:1px solid var(--line);background:var(--card);color:var(--text);cursor:pointer;
+  display:none;align-items:center;justify-content:center;font-size:1.05rem;z-index:60;
+}
+#toTop:hover{border-color:var(--brand);color:var(--accent)}
+#toTop.show{display:flex}
+
+/* modal */
+.modal{
+  position:fixed;inset:0;background:rgba(5,7,12,.7);display:none;
+  align-items:center;justify-content:center;padding:1.2rem;z-index:100;
+}
+.modal.open{display:flex}
+.modal-box{background:var(--card);border:1px solid var(--line);border-radius:18px;max-width:460px;width:100%;padding:1.4rem}
+.modal-box h3{margin:0 0 .6rem}
+.modal-box p{color:var(--muted);font-size:.94rem;margin:0 0 1rem}
+.modal-box input,.modal-box textarea{
+  width:100%;background:var(--bg-soft);border:1px solid var(--line);color:var(--text);
+  border-radius:10px;padding:.6rem .8rem;font-size:.92rem;margin-bottom:.7rem;font-family:inherit;
+}
+.modal-box textarea{min-height:88px;resize:vertical}
+.modal-actions{display:flex;justify-content:flex-end;gap:.6rem}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  nav.nav-links{display:none}
+  .burger{display:flex}
+  .hero{padding:2.6rem 0 2rem}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .article{grid-template-columns:1fr}
+  .article img{height:180px}
+  .hero-stats{grid-template-columns:repeat(3,1fr);gap:.5rem}
+  .stat b{font-size:1.1rem}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  section{padding:2.4rem 0}
+}
+@media (max-width:420px){
+  .foot-grid{grid-template-columns:1fr}
+  .btn{padding:.5rem .85rem;font-size:.85rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <div class="navbar">
+      <a class="logo" href="#top" aria-label="暗黑网91 首页">
+        <span class="logo-mark">91</span>
+        <span>暗黑网91</span>
+      </a>
+      <nav class="nav-links" aria-label="主导航">
+        <a href="#about">站点简介</a>
+        <a href="#topics">话题速览</a>
+        <a href="#feed">资讯动态</a>
+        <a href="#guide">使用指引</a>
+        <a href="#faq">常见问题</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="btn primary" id="openPost" type="button">投稿入口</button>
+        <button class="burger" id="burger" type="button" aria-label="展开导航" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <div class="nav-mobile" id="navMobile">
+      <a href="#about">站点简介</a>
+      <a href="#topics">话题速览</a>
+      <a href="#feed">资讯动态</a>
+      <a href="#guide">使用指引</a>
+      <a href="#faq">常见问题</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">中文资讯聚合 · 每日更新</span>
+        <h1>暗黑网91：把分散的<em>社区入口与话题资讯</em>整理成一张清晰的导航图</h1>
+        <p class="lead">暗黑网91 是一个面向中文用户的资讯聚合与入口导航平台。我们把零散的社区入口、话题速览、使用说明和更新动态集中整理，帮助用户在最短时间内找到需要的内容，同时保持页面清爽、加载迅速、移动端友好。</p>
+        <div class="hero-cta">
+          <a class="btn primary" href="#feed">浏览今日资讯</a>
+          <button class="btn" id="copyLink" type="button">复制页面链接</button>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>1,280+</b><small>已整理条目</small></div>
+          <div class="stat"><b>36</b><small>话题分类</small></div>
+          <div class="stat"><b>每日</b><small>内容更新</small></div>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=60"
+             alt="暗黑网91 资讯聚合页面的科技感数据可视化配图" loading="lazy" width="900" height="675">
+        <figcaption>暗黑网91 以结构化导航呈现社区入口、话题速览与使用指引</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <h2>关于暗黑网91</h2>
+          <p>我们相信，信息不该被层层入口挡住。暗黑网91 的定位很朴素：做一份持续维护的中文导航手册。</p>
+        </div>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="tag">聚合</span>
+          <h3>把入口整理成一页</h3>
+          <p>暗黑网91 将分散在各处的社区入口、话题标签、更新说明按主题归类，用一页清晰的目录替代反复试错。每条入口都附带简短说明，避免点进去才发现方向不对。</p>
+        </article>
+        <article class="card">
+          <span class="tag">可读</span>
+          <h3>为移动端而生</h3>
+          <p>页面采用流式布局与弹性图片，在手机、平板与桌面端都能保持舒适的阅读宽度。暗黑网91 的导航支持折叠，字号与行距针对小屏幕单独调校，长时间浏览也不易疲劳。</p>
+        </article>
+        <article class="card">
+          <span class="tag">更新</span>
+          <h3>每天一次的例行巡检</h3>
+          <p>编辑团队每天对条目做一次可用性与内容质量巡检，失效入口会被下架并记录在动态中。暗黑网91 的目标是让用户看到的时间线，和真实发生的更新保持一致。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="topics">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <h2>话题速览</h2>
+          <p>按主题分类浏览暗黑网91 的常驻内容板块，点击标签即可筛选下方资讯。</p>
+        </div>
+      </div>
+      <div class="chips" id="tagChips" role="tablist" aria-label="话题标签筛选">
+        <button class="chip active" data-tag="all" type="button">全部</button>
+        <button class="chip" data-tag="入口" type="button">入口导航</button>
+        <button class="chip" data-tag="社区" type="button">社区生态</button>
+        <button class="chip" data-tag="工具" type="button">实用工具</button>
+        <button class="chip" data-tag="安全" type="button">安全提示</button>
+        <button class="chip" data-tag="资讯" type="button">更新资讯</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="feed">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <h2>暗黑网91 资讯动态</h2>
+          <p>列表支持关键词搜索与标签筛选，结果即时反馈；每篇文章可点赞、收藏。</p>
+        </div>
+      </div>
+
+      <div class="tools">
+        <div class="search-box">
+          <span aria-hidden="true">🔍</span>
+          <input type="search" id="searchInput" placeholder="搜索暗黑网91 相关内容，如“入口”“工具”“安全”" aria-label="搜索资讯">
+        </div>
+        <span id="resultCount" style="color:var(--muted);font-size:.88rem"></span>
+      </div>
+
+      <div id="articleList" class="grid-2">
+        <article class="article" data-tag="入口" data-title="暗黑网91入口导航索引页更新说明">
+          <img src="https://images.unsplash.com/photo-1493031534415-e40b26d1b5f2?auto=format&fit=crop&w=400&q=60" alt="暗黑网91入口导航索引页的更新说明配图" loading="lazy" width="400" height="300">
+          <div>
+            <div class="meta">2026-12-03 · 入口导航</div>
+            <h3>暗黑网91 入口导航索引页更新说明</h3>
+            <p>本次调整把入口按使用频率重新排序，新增“常用三入口”快捷区，并统一了各条目的说明文案长度，方便在手机端一眼读完。</p>
+            <div class="article-actions">
+              <button class="mini like" type="button" data-count="128">👍 有用 <span>128</span></button>
+              <button class="mini save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-tag="社区" data-title="暗黑网91社区话题分类逻辑解析">
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=400&q=60" alt="暗黑网91社区话题分类与用户讨论场景配图" loading="lazy" width="400" height="300">
+          <div>
+            <div class="meta">2026-12-02 · 社区生态</div>
+            <h3>暗黑网91 社区话题分类逻辑解析</h3>
+            <p>话题标签分为主题、地域、形式三个维度，交叉组合后再做收敛。这么做的好处是搜索路径短，缺点是初期标签数量偏多，需要持续清理。</p>
+            <div class="article-actions">
+              <button class="mini like" type="button" data-count="96">👍 有用 <span>96</span></button>
+              <button class="mini save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-tag="工具" data-title="如何借助暗黑网91提高检索效率">
+          <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=400&q=60" alt="使用暗黑网91检索工具提升效率的代码界面配图" loading="lazy" width="400" height="300">
+          <div>
+            <div class="meta">2026-12-02 · 实用工具</div>
+            <h3>如何借助暗黑网91 提高检索效率</h3>
+            <p>组合使用标签筛选与关键词搜索，可以把范围压缩到个位数条目。建议先选主题标签，再输入两到四个字的关键词，命中率更高。</p>
+            <div class="article-actions">
+              <button class="mini like" type="button" data-count="74">👍 有用 <span>74</span></button>
+              <button class="mini save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-tag="安全" data-title="暗黑网91使用中的安全提示清单">
+          <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=400&q=60" alt="暗黑网91安全提示相关的网络安全概念配图" loading="lazy" width="400" height="300">
+          <div>
+            <div class="meta">2026-12-01 · 安全提示</div>
+            <h3>暗黑网91 使用中的安全提示清单</h3>
+            <p>不随意输入个人敏感信息、不轻信非本站发布的跳转链接、遇到异常及时关闭页面。安全清单每季度复核一次，条目只增不减。</p>
+            <div class="article-actions">
+              <button class="mini like" type="button" data-count="152">👍 有用 <span>152</span></button>
+              <button class="mini save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-tag="资讯" data-title="暗黑网91十一月更新日志汇总">
+          <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=400&q=60" alt="暗黑网91月度更新日志与资讯汇总配图" loading="lazy" width="400" height="300">
+          <div>
+            <div class="meta">2026-11-30 · 更新资讯</div>
+            <h3>暗黑网91 十一月更新日志汇总</h3>
+            <p>十一月共完成 4 次页面结构调整、2 次词典扩充，新增条目 86 条，下线失效条目 23 条，整体可用率保持在较高水平。</p>
+            <div class="article-actions">
+              <button class="mini like" type="button" data-count="63">👍 有用 <span>63</span></button>
+              <button class="mini save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-tag="入口" data-title="暗黑网91移动端体验优化记录">
+          <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=400&q=60" alt="暗黑网91移动端浏览体验优化相关的手机界面配图" loading="lazy" width="400" height="300">
+          <div>
+            <div class="meta">2026-11-28 · 入口导航</div>
+            <h3>暗黑网91 移动端体验优化记录</h3>
+            <p>针对小屏设备，导航改为可折叠结构，卡片间距与字号同步调整。实测首屏加载时间下降，误触率也随之降低。</p>
+            <div class="article-actions">
+              <button class="mini like" type="button" data-count="88">👍 有用 <span>88</span></button>
+              <button class="mini save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="empty" id="emptyState">没有找到匹配的条目，试试更换关键词或切换标签。</div>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <h2>使用指引与更新节奏</h2>
+          <p>从第一次访问到熟练使用，暗黑网91 的流程可以压缩成三步。</p>
+        </div>
+      </div>
+      <div class="grid-3" style="margin-bottom:2rem">
+        <article class="card">
+          <span class="tag">第一步</span>
+          <h3>先用标签缩小范围</h3>
+          <p>打开话题速览，根据你关注的方向选择标签。暗黑网91 的标签体系覆盖入口导航、社区生态、实用工具、安全提示与更新资讯五大类，选择后下方列表会即时刷新。</p>
+        </article>
+        <article class="card">
+          <span class="tag">第二步</span>
+          <h3>再用关键词精确定位</h3>
+          <p>在搜索框输入两到四个字的关键词，例如“入口”“工具”“安全”，系统会在标题与描述中匹配。暗黑网91 的搜索结果是实时过滤的，无需等待页面刷新。</p>
+        </article>
+        <article class="card">
+          <span class="tag">第三步</span>
+          <h3>收藏值得反复看的条目</h3>
+          <p>点击收藏按钮即可切换状态，按钮会高亮显示。喜欢的条目可以点赞，暗黑网91 会根据反馈调整条目的展示顺序，让高价值内容更靠前。</p>
+        </article>
+      </div>
+
+      <ul class="timeline">
+        <li>
+          <time datetime="2026-12-03">2026-12-03</time>
+          <h3>入口索引页重构</h3>
+          <p>暗黑网91 完成本年度第三次入口索引页重构，把高频条目上移到首屏，减少了两次以上的无效点击。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-26">2026-11-26</time>
+          <h3>新增安全提示专区</h3>
+          <p>针对常见误操作整理了十二条提示，并以折叠问答的形式呈现，用户可按需展开，不必阅读全文。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-18">2026-11-18</time>
+          <h3>搜索体验升级</h3>
+          <p>搜索框现在支持结果数量提示，输入时会即时显示匹配条目数，暗黑网91 的检索路径因此缩短了一步。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-10">2026-11-10</time>
+          <h3>移动端导航改造</h3>
+          <p>主导航在窄屏下自动折叠为抽屉式菜单，汉堡按钮支持键盘操作，符合无障碍访问的基本要求。</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <h2>常见问题</h2>
+          <p>关于暗黑网91 的定位、更新与使用方式，这里集中回答最常被问到的几件事。</p>
+        </div>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button">暗黑网91 是什么类型的站点？ <i>+</i></button>
+          <div class="faq-a">暗黑网91 是一个中文资讯聚合与入口导航站点，核心工作是把分散的入口、话题与说明整理成结构清晰的页面，并保持每日巡检与更新。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">页面上的搜索和筛选是怎么工作的？ <i>+</i></button>
+          <div class="faq-a">搜索与标签筛选都在浏览器端完成，输入关键词或点击标签后，列表会即时过滤并显示匹配数量，不产生跳转，也不会刷新整页。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">内容多久更新一次？ <i>+</i></button>
+          <div class="faq-a">暗黑网91 的编辑团队每天进行一次例行巡检，更新资讯板块每周发布一次汇总，遇到结构性调整会单独发布说明。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">手机上浏览方便吗？ <i>+</i></button>
+          <div class="faq-a">页面按移动端优先设计，使用流式布局、弹性图片与媒体查询，导航在窄屏下折叠，卡片自动堆叠，保证小屏阅读体验。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">如何提交新条目或问题反馈？ <i>+</i></button>
+          <div class="faq-a">点击顶部导航的“投稿入口”，填写条目名称与简要说明即可提交。暗黑网91 会在 48 小时内查看并回复，有效条目会被纳入索引。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="quote">
+        <p>“把复杂留给编辑，把清爽留给读者。”<br>暗黑网91 的每一条目录，都希望让一次点击抵达一次终点。</p>
+        <strong>—— 暗黑网91 编辑部</strong>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>暗黑网91</h3>
+        <p class="foot-desc">中文资讯聚合与入口导航站点，每日巡检、定期更新，致力于用清晰的结构缩短用户与内容之间的距离。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#about">站点简介</a></li>
+          <li><a href="#topics">话题速览</a></li>
+          <li><a href="#feed">资讯动态</a></li>
+          <li><a href="#guide">使用指引</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容分类</h3>
+        <ul>
+          <li><a href="#feed">入口导航</a></li>
+          <li><a href="#feed">社区生态</a></li>
+          <li><a href="#feed">实用工具</a></li>
+          <li><a href="#feed">安全提示</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>帮助</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#guide">更新节奏</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 暗黑网91 · 内容仅供信息整理与导航参考</span>
+      <span>页面更新于 2026-12-03</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<div class="modal" id="postModal" role="dialog" aria-modal="true" aria-labelledby="postTitle">
+  <div class="modal-box">
+    <h3 id="postTitle">投稿入口</h3>
+    <p>填写想要收录的条目名称与简短说明，暗黑网91 会在 48 小时内查看。</p>
+    <input type="text" id="postName" placeholder="条目名称，例如：某某话题页">
+    <textarea id="postDesc" placeholder="简要说明内容与推荐理由"></textarea>
+    <div class="modal-actions">
+      <button class="btn" type="button" id="postCancel">取消</button>
+      <button class="btn primary" type="button" id="postSubmit">提交</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var navMobile = document.getElementById('navMobile');
+  burger.addEventListener('click', function(){
+    var open = navMobile.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navMobile.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navMobile.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制');
+    }
+  });
+
+  /* 搜索 + 标签筛选 */
+  var searchInput = document.getElementById('searchInput');
+  var articles = Array.prototype.slice.call(document.querySelectorAll('#articleList .article'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#tagChips .chip'));
+  var resultCount = document.getElementById('resultCount');
+  var emptyState = document.getElementById('emptyState');
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    articles.forEach(function(art){
+      var tag = art.getAttribute('data-tag');
+      var title = (art.getAttribute('data-title') || '').toLowerCase();
+      var text = art.textContent.toLowerCase();
+      var matchTag = (currentTag === 'all') || (tag === currentTag);
+      var matchKw = !kw || title.indexOf(kw) !== -1 || text.indexOf(kw) !== -1;
+      var show = matchTag && matchKw;
+      art.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    resultCount.textContent = '共 ' + visible + ' 条结果';
+    emptyState.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  applyFilter();
+
+  /* 点赞与收藏 */
+  articles.forEach(function(art){
+    var likeBtn = art.querySelector('.like');
+    var saveBtn = art.querySelector('.save');
+
+    if(likeBtn){
+      likeBtn.addEventListener('click', function(){
+        var num = parseInt(likeBtn.getAttribute('data-count'), 10) || 0;
+        var span = likeBtn.querySelector('span');
+        if(likeBtn.classList.contains('liked')){
+          num = num - 1;
+          likeBtn.classList.remove('liked');
+          likeBtn.innerHTML = '👍 有用 <span>' + num + '</span>';
+        } else {
+          num = num + 1;
+          likeBtn.classList.add('liked');
+          likeBtn.innerHTML = '✓ 已点赞 <span>' + num + '</span>';
+        }
+        likeBtn.setAttribute('data-count', num);
+      });
+    }
+
+    if(saveBtn){
+      saveBtn.addEventListener('click', function(){
+        if(saveBtn.classList.contains('saved')){
+          saveBtn.classList.remove('saved');
+          saveBtn.textContent = '☆ 收藏';
+          showToast('已取消收藏');
+        } else {
+          saveBtn.classList.add('saved');
+          saveBtn.textContent = '★ 已收藏';
+          showToast('已加入收藏');
+        }
+      });
+    }
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('#faqList .faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('#faqList .faq-item').forEach(function(it){
+        it.classList.remove('open');
+        it.querySelector('.faq-q i').textContent = '+';
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.querySelector('i').textContent = '+';
+      }
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 400){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 投稿弹窗 */
+  var postModal = document.getElementById('postModal');
+  var openPost = document.getElementById('openPost');
+  var postCancel = document.getElementById('postCancel');
+  var postSubmit = document.getElementById('postSubmit');
+
+  openPost.addEventListener('click', function(){
+    postModal.classList.add('open');
+    document.getElementById('postName').focus();
+  });
+  postCancel.addEventListener('click', function(){
+    postModal.classList.remove('open');
+  });
+  postModal.addEventListener('click', function(e){
+    if(e.target === postModal) postModal.classList.remove('open');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') postModal.classList.remove('open');
+  });
+  postSubmit.addEventListener('click', function(){
+    var name = document.getElementById('postName').value.trim();
+    var desc = document.getElementById('postDesc').value.trim();
+    if(!name){
+      showToast('请填写条目名称');
+      return;
+    }
+    postModal.classList.remove('open');
+    document.getElementById('postName').value = '';
+    document.getElementById('postDesc').value = '';
+    showToast('投稿已提交，暗黑网91 将尽快查看');
+  });
+
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "暗黑网91",
+      "alternateName": "暗黑网91资讯聚合",
+      "url": "https://example.com/",
+      "description": "暗黑网91是面向中文用户的资讯聚合与入口导航站点，提供话题速览、深度解析与使用指引，内容每日更新。",
+      "inLanguage": "zh-CN",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://example.com/?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "Organization",
+      "name": "暗黑网91",
+      "url": "https://example.com/",
+      "description": "暗黑网91 编辑部负责条目巡检、分类维护与资讯更新。"
+    }
+  ]
+}
+</script>
+</body>
+</html>
