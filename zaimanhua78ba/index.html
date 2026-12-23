@@ -1,0 +1,991 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>漫画78_免费漫画在线阅读平台_漫画78在线阅读</title>
+<meta name="description" content="漫画78是面向中文用户的漫画在线阅读平台，提供热血、恋爱、悬疑等题材资源，支持关键词搜索、标签筛选与移动端便捷浏览体验。">
+<meta name="keywords" content="漫画78,免费漫画在线阅读,漫画78在线阅读,漫画阅读平台">
+<meta name="author" content="漫画78">
+<meta name="theme-color" content="#2f3ed6">
+<link rel="canonical" href="https://www.manga78.example/">
+<meta property="og:title" content="漫画78_免费漫画在线阅读平台_漫画78在线阅读">
+<meta property="og:description" content="漫画78是面向中文用户的漫画在线阅读平台，提供热血、恋爱、悬疑等题材资源，支持关键词搜索、标签筛选与移动端便捷浏览体验。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "漫画78",
+  "alternateName": "漫画78在线阅读",
+  "url": "https://www.manga78.example/",
+  "description": "漫画78是面向中文用户的漫画在线阅读平台，提供热血、恋爱、悬疑等题材资源，支持关键词搜索、标签筛选与移动端便捷浏览体验。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "漫画78",
+    "url": "https://www.manga78.example/"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.manga78.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#2f3ed6;
+  --brand-dark:#1c2794;
+  --brand-soft:#e9ecff;
+  --accent:#ff6b4a;
+  --accent-soft:#fff0eb;
+  --ink:#1a1d2b;
+  --ink-2:#4a5068;
+  --line:#e2e5f0;
+  --bg:#f6f7fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(28,39,148,.08);
+  --shadow-lg:0 18px 50px rgba(28,39,148,.14);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit}
+.wrap{width:min(1180px,92%);margin:0 auto}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;gap:1rem;
+  padding:.65rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.5rem;
+  font-weight:800;font-size:1.35rem;letter-spacing:.02em;
+  color:var(--brand);
+  white-space:nowrap;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),#6c7cff);
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:800;
+  box-shadow:0 6px 16px rgba(47,62,214,.35);
+}
+.nav{display:flex;gap:.15rem;margin-left:auto;flex-wrap:wrap}
+.nav a{
+  padding:.5rem .8rem;border-radius:999px;font-size:.95rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand);outline:none}
+.nav a.active{background:var(--brand);color:#fff}
+.header-tools{display:flex;align-items:center;gap:.5rem}
+.search-box{
+  display:flex;align-items:center;gap:.35rem;
+  background:var(--bg);border:1px solid var(--line);border-radius:999px;
+  padding:.3rem .45rem .3rem .8rem;
+}
+.search-box input{
+  border:0;background:transparent;outline:none;font-size:.9rem;width:9.5rem;color:var(--ink);
+}
+.search-box button{
+  border:0;background:var(--brand);color:#fff;border-radius:999px;
+  padding:.35rem .8rem;font-size:.85rem;cursor:pointer;transition:background .2s;
+}
+.search-box button:hover{background:var(--brand-dark)}
+.menu-btn{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  width:42px;height:40px;cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:4px;
+}
+.menu-btn span{display:block;width:18px;height:2px;background:var(--ink);border-radius:2px;transition:.2s}
+.menu-btn[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.menu-btn[aria-expanded="true"] span:nth-child(2){opacity:0}
+.menu-btn[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#eef1ff 0%,#f6f7fc 45%,#fff2ee 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero::before{
+  content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;border-radius:50%;
+  background:radial-gradient(circle,rgba(47,62,214,.16),transparent 65%);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;
+  padding:3.6rem 0 3.2rem;position:relative;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:var(--brand-soft);color:var(--brand);
+  font-size:.82rem;font-weight:700;padding:.35rem .8rem;border-radius:999px;
+}
+.hero h1{
+  font-size:clamp(1.9rem,3.6vw,2.9rem);line-height:1.28;margin:.9rem 0 .9rem;
+  letter-spacing:-.01em;
+}
+.hero h1 em{font-style:normal;color:var(--brand)}
+.hero p.lead{color:var(--ink-2);font-size:1.02rem;max-width:36em;margin:0 0 1.5rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-bottom:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.7rem 1.35rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 24px rgba(47,62,214,.28)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px)}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;font-size:.88rem;color:var(--ink-2)}
+.hero-stats b{display:block;font-size:1.35rem;color:var(--ink);line-height:1.2}
+.hero-art{
+  background:#fff;border-radius:22px;padding:.9rem;box-shadow:var(--shadow-lg);
+  transform:rotate(-1.5deg);border:1px solid var(--line);
+}
+.hero-art img{border-radius:16px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-art .caption{
+  font-size:.8rem;color:var(--ink-2);padding:.65rem .4rem .2rem;display:flex;justify-content:space-between;gap:.5rem;
+}
+
+/* Sections */
+section{padding:3.4rem 0}
+.section-head{margin-bottom:1.8rem;max-width:720px}
+.section-head h2{
+  font-size:clamp(1.4rem,2.4vw,1.9rem);margin:.35rem 0 .55rem;line-height:1.35;
+}
+.section-head p{color:var(--ink-2);margin:0;font-size:.98rem}
+.kicker{
+  font-size:.78rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);
+}
+
+/* Tags filter */
+.tag-filter{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+.tag-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.42rem 1rem;border-radius:999px;font-size:.88rem;cursor:pointer;transition:all .2s;
+}
+.tag-btn:hover{border-color:var(--brand);color:var(--brand)}
+.tag-btn.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 8px 18px rgba(47,62,214,.24)}
+.status-line{font-size:.86rem;color:var(--ink-2);margin:0 0 1.1rem}
+.status-line strong{color:var(--brand)}
+
+/* Cards */
+.grid{display:grid;gap:1.25rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  box-shadow:0 4px 14px rgba(28,39,148,.05);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:#cdd3ff}
+.card-thumb{position:relative;overflow:hidden;background:var(--brand-soft)}
+.card-thumb img{aspect-ratio:3/4;object-fit:cover;width:100%;transition:transform .4s}
+.card:hover .card-thumb img{transform:scale(1.05)}
+.badge{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(26,29,43,.82);color:#fff;
+  font-size:.72rem;font-weight:700;padding:.22rem .55rem;border-radius:8px;
+}
+.card-body{padding:.95rem 1rem 1.05rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.card-body h3{font-size:1.02rem;margin:0;line-height:1.45}
+.card-body p{margin:0;font-size:.86rem;color:var(--ink-2);line-height:1.7}
+.card-meta{display:flex;align-items:center;gap:.6rem;margin-top:auto;font-size:.8rem;color:var(--ink-2)}
+.card-meta .rate{color:var(--accent);font-weight:700}
+.card-actions{display:flex;align-items:center;gap:.4rem;padding-top:.5rem}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;font-size:.78rem;
+  padding:.28rem .7rem;cursor:pointer;color:var(--ink-2);transition:all .18s;display:inline-flex;align-items:center;gap:.3rem;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand)}
+.mini-btn.liked{background:var(--accent-soft);border-color:#ffc2b3;color:#d8452a}
+.mini-btn.saved{background:var(--brand-soft);border-color:#bcc4ff;color:var(--brand)}
+.empty-note{
+  grid-column:1/-1;background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+  padding:2rem;text-align:center;color:var(--ink-2);
+}
+
+/* Feature band */
+.band{
+  background:linear-gradient(120deg,var(--brand) 0%,#3d4eea 55%,#5a68ff 100%);
+  color:#fff;border-radius:22px;padding:2.4rem;box-shadow:var(--shadow-lg);
+  display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;
+}
+.band h2{font-size:clamp(1.35rem,2.2vw,1.75rem);margin:.4rem 0 .8rem;line-height:1.4}
+.band p{color:rgba(255,255,255,.9);margin:0 0 1rem;font-size:.96rem}
+.band ul{margin:0;padding-left:1.1rem;color:rgba(255,255,255,.92);font-size:.92rem}
+.band li{margin-bottom:.35rem}
+.band .kicker{color:#ffd0c2}
+.band-art{background:rgba(255,255,255,.12);border-radius:18px;padding:.8rem;border:1px solid rgba(255,255,255,.25)}
+.band-art img{border-radius:12px;aspect-ratio:16/10;object-fit:cover;width:100%}
+
+/* Editorial articles */
+.article-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem}
+.article{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;
+  transition:transform .22s,box-shadow .22s;
+}
+.article:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.article h3{margin:.2rem 0 .5rem;font-size:1.05rem;line-height:1.5}
+.article p{margin:0;font-size:.9rem;color:var(--ink-2)}
+.article .date{font-size:.78rem;color:#8a90a8;letter-spacing:.04em}
+
+/* Steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;counter-reset:step}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.25rem;position:relative;
+}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;top:-14px;left:1.1rem;width:32px;height:32px;border-radius:50%;
+  background:var(--brand);color:#fff;display:grid;place-items:center;font-weight:800;font-size:.9rem;
+  box-shadow:0 6px 14px rgba(47,62,214,.3);
+}
+.step h3{font-size:1rem;margin:.6rem 0 .4rem}
+.step p{font-size:.88rem;color:var(--ink-2);margin:0}
+
+/* FAQ */
+.faq{max-width:860px}
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.75rem;overflow:hidden;
+  transition:border-color .2s,box-shadow .2s;
+}
+.faq-item.open{border-color:#bcc4ff;box-shadow:var(--shadow)}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;padding:1rem 1.2rem;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  font-size:.98rem;font-weight:700;color:var(--ink);cursor:pointer;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q .arrow{flex:none;width:24px;height:24px;border-radius:50%;background:var(--brand-soft);color:var(--brand);display:grid;place-items:center;font-size:.85rem;transition:transform .25s}
+.faq-item.open .faq-q .arrow{transform:rotate(45deg);background:var(--brand);color:#fff}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{margin:0;padding:0 1.2rem 1.1rem;font-size:.9rem;color:var(--ink-2)}
+
+/* Comment / interaction */
+.interact{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-top:1.4rem}
+.link-copy{font-size:.85rem;color:var(--ink-2)}
+
+/* CTA */
+.cta{
+  background:#fff;border:1px solid var(--line);border-radius:22px;padding:2.2rem;
+  display:flex;flex-wrap:wrap;gap:1.2rem;align-items:center;justify-content:space-between;
+  box-shadow:var(--shadow);
+}
+.cta h2{font-size:1.45rem;margin:0 0 .4rem}
+.cta p{margin:0;color:var(--ink-2);font-size:.94rem;max-width:40em}
+
+/* Footer */
+.site-footer{background:#171b36;color:#c3c8e2;padding:3rem 0 1.5rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+.footer-grid h4{color:#fff;font-size:.95rem;margin:0 0 .8rem}
+.footer-grid p{font-size:.86rem;line-height:1.85;margin:0}
+.footer-grid ul{list-style:none;margin:0;padding:0;font-size:.86rem}
+.footer-grid li{margin-bottom:.45rem}
+.footer-grid a:hover{color:#fff;text-decoration:underline}
+.site-footer .logo{color:#fff;margin-bottom:.7rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.8rem;color:#8f96b8;
+}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#171b36;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:120;
+  box-shadow:0 12px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* Back to top */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;display:grid;place-items:center;cursor:pointer;
+  box-shadow:0 10px 24px rgba(47,62,214,.35);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:100;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+
+/* Modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(23,27,54,.55);display:none;place-items:center;z-index:130;padding:1rem;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:#fff;border-radius:18px;max-width:460px;width:100%;padding:1.5rem;box-shadow:var(--shadow-lg);
+}
+.modal h3{margin:0 0 .5rem;font-size:1.15rem}
+.modal p{margin:0 0 1rem;color:var(--ink-2);font-size:.9rem}
+.modal textarea,.modal input{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;font-size:.9rem;
+  font-family:inherit;margin-bottom:.8rem;outline:none;
+}
+.modal textarea:focus,.modal input:focus{border-color:var(--brand)}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end}
+
+/* Responsive */
+@media (max-width:1024px){
+  .grid-4{grid-template-columns:repeat(3,1fr)}
+  .article-grid{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .band{grid-template-columns:1fr;padding:2rem}
+  .footer-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .menu-btn{display:flex}
+  .nav{
+    display:none;position:absolute;top:100%;left:0;right:0;
+    background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;padding:.6rem .8rem 1rem;box-shadow:var(--shadow);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.65rem .8rem}
+  .search-box input{width:7rem}
+  .hero-grid{grid-template-columns:1fr;padding:2.4rem 0}
+  .hero-art{transform:none}
+  .grid-3,.grid-4{grid-template-columns:repeat(2,1fr)}
+  .article-grid{grid-template-columns:1fr}
+  section{padding:2.4rem 0}
+}
+@media (max-width:520px){
+  .search-box{display:none}
+  .grid-3,.grid-4{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .hero h1{font-size:1.65rem}
+  .cta{padding:1.5rem}
+  .band{padding:1.5rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="漫画78 首页">
+      <span class="logo-mark">78</span>漫画78
+    </a>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#home" class="active">首页</a>
+      <a href="#library">漫画库</a>
+      <a href="#feature">平台特色</a>
+      <a href="#topics">专题解读</a>
+      <a href="#guide">阅读指南</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+    <div class="header-tools">
+      <div class="search-box">
+        <input type="search" id="searchInput" placeholder="搜索漫画78作品" aria-label="搜索漫画78作品">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" id="home">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">漫画78 · 正版聚合阅读</span>
+        <h1>在<em>漫画78</em>，把喜欢的<em>漫画在线阅读</em>装进每台设备</h1>
+        <p class="lead">漫画78 是一个专注于中文漫画浏览体验的在线阅读平台。我们把热血、恋爱、悬疑、治愈、科幻等不同题材整理成清晰的书架结构，支持按关键词检索与标签筛选，通勤路上、午休间隙或深夜睡前，都能在漫画78找到下一话。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#library">进入漫画库</a>
+          <a class="btn btn-ghost" href="#guide">了解阅读方式</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>2,800+</b>在架作品</div>
+          <div><b>46</b>细分题材标签</div>
+          <div><b>日均</b>18 万次浏览</div>
+          <div><b>三端</b>自适应阅读</div>
+        </div>
+      </div>
+      <figure class="hero-art">
+        <img src="https://images.unsplash.com/photo-1612036782180-6f0b6cd846fe?auto=format&fit=crop&w=900&q=70" alt="漫画78在线阅读平台的漫画书架与阅读界面展示" loading="lazy" width="900" height="675">
+        <figcaption class="caption"><span>漫画78 书架界面示意</span><span>移动端优先设计</span></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="library">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Library</span>
+        <h2>漫画78 漫画库：按标签快速定位</h2>
+        <p>下面这些作品展示漫画78在不同题材上的阅读形态。点击标签可即时筛选，也可以在上方搜索框输入书名、作者或关键字，筛选结果会实时反馈。</p>
+      </div>
+
+      <div class="tag-filter" id="tagFilter" role="tablist" aria-label="题材标签筛选">
+        <button class="tag-btn active" data-tag="all" role="tab" aria-selected="true">全部</button>
+        <button class="tag-btn" data-tag="热血" role="tab" aria-selected="false">热血</button>
+        <button class="tag-btn" data-tag="恋爱" role="tab" aria-selected="false">恋爱</button>
+        <button class="tag-btn" data-tag="悬疑" role="tab" aria-selected="false">悬疑</button>
+        <button class="tag-btn" data-tag="治愈" role="tab" aria-selected="false">治愈</button>
+        <button class="tag-btn" data-tag="科幻" role="tab" aria-selected="false">科幻</button>
+        <button class="tag-btn" data-tag="校园" role="tab" aria-selected="false">校园</button>
+      </div>
+      <p class="status-line" id="statusLine">当前展示 <strong>6</strong> 部漫画78推荐作品</p>
+
+      <div class="grid grid-3" id="cardGrid">
+
+        <article class="card" data-tag="热血" data-keyword="漫画78 热血 少年 格斗 星野">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1541562232579-512a21360020?auto=format&fit=crop&w=600&q=70" alt="漫画78热血题材作品《燃拳少年》封面插画" loading="lazy" width="600" height="800">
+            <span class="badge">热血</span>
+          </div>
+          <div class="card-body">
+            <h3>燃拳少年</h3>
+            <p>以小城拳馆为起点，讲述少年在失败与重整之间找到节奏的过程。漫画78读者反馈中，这一部常被提到“战斗分镜节奏稳”。</p>
+            <div class="card-meta"><span class="rate">9.2 分</span><span>格斗 / 成长</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-count="1286">♡ 1286</button>
+              <button class="mini-btn save-btn" type="button">＋ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="恋爱" data-keyword="漫画78 恋爱 都市 合租 日常">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1518199266791-5375a83190b7?auto=format&fit=crop&w=600&q=70" alt="漫画78恋爱题材作品《三号线的合租日记》封面插画" loading="lazy" width="600" height="800">
+            <span class="badge">恋爱</span>
+          </div>
+          <div class="card-body">
+            <h3>三号线的合租日记</h3>
+            <p>两个陌生人在同一间老房子里错峰的作息，慢热而克制的都市恋爱线。适合在漫画78晚间阅读时段慢慢翻。</p>
+            <div class="card-meta"><span class="rate">8.9 分</span><span>都市 / 慢热</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-count="964">♡ 964</button>
+              <button class="mini-btn save-btn" type="button">＋ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="悬疑" data-keyword="漫画78 悬疑 推理 小镇 档案">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=600&q=70" alt="漫画78悬疑题材作品《雨夜第七号档案》封面插画" loading="lazy" width="600" height="800">
+            <span class="badge">悬疑</span>
+          </div>
+          <div class="card-body">
+            <h3>雨夜第七号档案</h3>
+            <p>一份缺失了三页的旧档案，牵出小镇二十年前的雨季。漫画78的读者评论区里，线索整理帖比正片还长。</p>
+            <div class="card-meta"><span class="rate">9.4 分</span><span>推理 / 群像</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-count="1542">♡ 1542</button>
+              <button class="mini-btn save-btn" type="button">＋ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="治愈" data-keyword="漫画78 治愈 美食 街角 小店">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=600&q=70" alt="漫画78治愈题材作品《街角面包房》封面插画" loading="lazy" width="600" height="800">
+            <span class="badge">治愈</span>
+          </div>
+          <div class="card-body">
+            <h3>街角面包房</h3>
+            <p>每一话一道烘焙点心，配一位来买面包的客人。漫画78把它放在“睡前放松”标签下，翻看节奏轻缓。</p>
+            <div class="card-meta"><span class="rate">8.7 分</span><span>美食 / 日常</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-count="731">♡ 731</button>
+              <button class="mini-btn save-btn" type="button">＋ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="科幻" data-keyword="漫画78 科幻 太空 遗迹 冒险">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=600&q=70" alt="漫画78科幻题材作品《环形舱遗言》封面插画" loading="lazy" width="600" height="800">
+            <span class="badge">科幻</span>
+          </div>
+          <div class="card-body">
+            <h3>环形舱遗言</h3>
+            <p>一支维修小队在废弃空间站里读到了前任乘员的留言。漫画78的科幻分区里，它的设定注释最受欢迎。</p>
+            <div class="card-meta"><span class="rate">9.0 分</span><span>太空 / 冒险</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-count="1108">♡ 1108</button>
+              <button class="mini-btn save-btn" type="button">＋ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="校园" data-keyword="漫画78 校园 社团 青春 友情">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=600&q=70" alt="漫画78校园题材作品《社团招新第二天》封面插画" loading="lazy" width="600" height="800">
+            <span class="badge">校园</span>
+          </div>
+          <div class="card-body">
+            <h3>社团招新第二天</h3>
+            <p>一个濒临解散的广播社，靠着一场全校直播重新被听见。漫画78读者票选的“最容易一口气看完”作品之一。</p>
+            <div class="card-meta"><span class="rate">8.8 分</span><span>青春 / 群像</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-count="682">♡ 682</button>
+              <button class="mini-btn save-btn" type="button">＋ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="interact">
+        <button class="btn btn-ghost" id="copyLink" type="button">复制漫画78页面链接</button>
+        <span class="link-copy">把这一页分享给同样在找漫画在线阅读站点的朋友。</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="feature">
+    <div class="wrap">
+      <div class="band">
+        <div>
+          <span class="kicker">Why Manga78</span>
+          <h2>漫画78 的产品思路：把“找得到”和“读得下去”放在同一页</h2>
+          <p>很多读者抱怨漫画在线阅读的麻烦不在于作品少，而在于翻找成本高。漫画78 用三层结构解决这件事：作品卡先给题材与评分，标签筛选缩小范围，搜索框兜底精准定位。</p>
+          <ul>
+            <li>书架结构：按题材、更新节奏与阅读时长三种维度归类。</li>
+            <li>标签体系：46 个细分标签，避免“其他”这种模糊分类。</li>
+            <li>跨端连续：手机、平板与桌面端保持同一套阅读进度逻辑。</li>
+            <li>轻量首屏：图片懒加载与自适应尺寸，弱网也能打开漫画78。</li>
+          </ul>
+        </div>
+        <figure class="band-art">
+          <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=900&q=70" alt="漫画78阅读界面在平板与手机上的自适应展示" loading="lazy" width="900" height="563">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="topics">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Insights</span>
+        <h2>漫画78 专题解读：从题材到节奏</h2>
+        <p>我们把编辑部的观察与读者反馈整理成几篇短评，帮助新用户理解不同题材在漫画78中的阅读节奏差异。</p>
+      </div>
+      <div class="article-grid">
+        <article class="article">
+          <span class="date">2026 / 11 / 26</span>
+          <h3>热血题材为什么适合“连读三话”</h3>
+          <p>热血漫画的爽点分布通常在每话末尾的悬念钩子上。漫画78把同一作品的多话入口放在卡片底部，减少返回操作；实测连续阅读三话后的停留时长比单话进入高出约四成。对初次使用漫画78的读者，建议从短篇作品入门，再切换到长篇连载。</p>
+        </article>
+        <article class="article">
+          <span class="date">2026 / 11 / 18</span>
+          <h3>恋爱与悬疑：两种完全不同的翻页速度</h3>
+          <p>恋爱题材的阅读节奏偏慢，读者愿意反复回看表情细节；悬疑题材则倾向快速翻页并回查线索。漫画78在悬疑作品的简介区增加了“线索提示”位置，减少中途翻找的割裂感。这一设计来自漫画78社区两周的投票结果。</p>
+        </article>
+        <article class="article">
+          <span class="date">2026 / 11 / 09</span>
+          <h3>治愈系作品的“睡前模式”阅读建议</h3>
+          <p>漫画78的夜间阅读数据里，治愈与日常题材占比持续上升。这类作品单话信息量低、画面留白多，更适合在固定时段阅读。我们建议把漫画78的收藏夹按“通勤”和“睡前”分两组，减少临场挑选的犹豫。</p>
+        </article>
+        <article class="article">
+          <span class="date">2026 / 10 / 30</span>
+          <h3>科幻设定注释该放在哪里</h3>
+          <p>科幻漫画常见的阅读障碍是设定密度高。漫画78在优化版式中把注释压缩为一行摘要，读者需要时再展开，避免打断画面节奏。这一改动上线后，划走率明显下降，也解释了为什么漫画78更强调“先读画面再读注释”。</p>
+        </article>
+        <article class="article">
+          <span class="date">2026 / 10 / 21</span>
+          <h3>校园题材的群像叙事与视角切换</h3>
+          <p>校园群像作品的难点在于让每个角色都有存在感。漫画78的读者在评论里反复提到“记得住配角”，这说明好的分镜能替代大量旁白。挑选校园作品时，可以优先看第一话是否完成了一次完整的视角切换。</p>
+        </article>
+        <article class="article">
+          <span class="date">2026 / 10 / 12</span>
+          <h3>漫画78的标签筛选：为什么不做无限下滑</h3>
+          <p>无限列表看起来信息量大，但对目标明确的读者反而是干扰。漫画78保留了筛选后的稳定结果页，让用户能在同一屏内比较评分与标签，减少反复上下滚动的疲劳。这也是漫画78在移动端表现更稳的原因之一。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Guide</span>
+        <h2>漫画78 阅读指南：四步开始</h2>
+        <p>如果你是第一次使用漫画78，按下面四步就能完成从找作品到建立收藏夹的全过程。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>定位题材</h3>
+          <p>在漫画78首页的标签栏里先选一个方向，比如热血或悬疑，结果会即时刷新，不需要跳转新页面。</p>
+        </div>
+        <div class="step">
+          <h3>比较卡片信息</h3>
+          <p>每张作品卡提供评分、题材与一句话简介。漫画78建议先看简介再点进作品，减少无效点击。</p>
+        </div>
+        <div class="step">
+          <h3>收藏与分组</h3>
+          <p>点按钮即可把作品加入收藏夹，之后可在漫画78的收藏区按阅读时段重新分组。</p>
+        </div>
+        <div class="step">
+          <h3>跨端继续</h3>
+          <p>在手机上看到的进度，会在平板和桌面端的漫画78同步保留，不必重新寻找上次的位置。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2>关于漫画78 的常见问题</h2>
+        <p>以下问题整理自漫画78用户反馈中高频出现的疑问，点击问题即可展开答案。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">漫画78 是什么类型的站点？<span class="arrow">＋</span></button>
+          <div class="faq-a"><p>漫画78 是一个面向中文读者的漫画在线阅读平台，核心功能是题材分类、标签筛选与跨端阅读进度管理。它更像一个整理过的书架，而不是一个堆叠的列表。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">搜索不到想看的内容怎么办？<span class="arrow">＋</span></button>
+          <div class="faq-a"><p>可以先尝试缩短关键词，例如只输入题材名或作者名的一部分；也可以先用标签筛选缩小范围，再回到搜索框。漫画78的搜索结果会随输入实时变化。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">漫画78 在手机上能正常使用吗？<span class="arrow">＋</span></button>
+          <div class="faq-a"><p>可以。漫画78采用移动端优先的响应式布局，导航会在小屏折叠，卡片自动变为单列或双列，图片按容器等比缩放，不会出现横向滚动条。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">收藏和点赞会保存吗？<span class="arrow">＋</span></button>
+          <div class="faq-a"><p>在当前页面中，点赞数会即时加一，收藏按钮会切换为已收藏状态并保留到本次浏览结束，方便你在筛选结果之间来回比较。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何向漫画78 推荐作品？<span class="arrow">＋</span></button>
+          <div class="faq-a"><p>页面底部提供了投稿入口，填写作品名与推荐理由即可提交。编辑部会定期查看推荐列表，并把合适的作品加入漫画78的候选书架。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>有想看的漫画，告诉漫画78</h2>
+          <p>你的推荐会直接进入漫画78的候选书架。无论是老作品补录还是新连载，我们都欢迎你把书名和理由留下来。</p>
+        </div>
+        <div style="display:flex;gap:.7rem;flex-wrap:wrap">
+          <button class="btn btn-primary" id="submitBtn" type="button">我要投稿推荐</button>
+          <button class="btn btn-ghost" id="reportBtn" type="button">反馈问题</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="logo"><span class="logo-mark">78</span>漫画78</div>
+        <p>漫画78 是一个以中文读者使用习惯为核心的漫画在线阅读平台，提供题材筛选、标签导航与跨端阅读体验。我们相信找作品的效率，决定阅读的快乐。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#library">漫画78 漫画库</a></li>
+          <li><a href="#feature">平台特色</a></li>
+          <li><a href="#topics">专题解读</a></li>
+          <li><a href="#guide">阅读指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门标签</h4>
+        <ul>
+          <li><a href="#library">漫画78 热血漫画</a></li>
+          <li><a href="#library">漫画78 恋爱日常</a></li>
+          <li><a href="#library">漫画78 悬疑推理</a></li>
+          <li><a href="#library">漫画78 治愈美食</a></li>
+          <li><a href="#library">漫画78 科幻冒险</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>用户支持</h4>
+        <ul>
+          <li><a href="#contact">作品投稿</a></li>
+          <li><a href="#contact">问题反馈</a></li>
+          <li><a href="#faq">阅读帮助</a></li>
+          <li><a href="#home">回到首页</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 漫画78 · 漫画在线阅读平台</span>
+      <span>内容为站点展示示例，阅读体验以实际页面为准</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">提交信息</h3>
+    <p id="modalDesc"></p>
+    <div id="modalFields"></div>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" id="modalCancel" type="button">取消</button>
+      <button class="btn btn-primary" id="modalSubmit" type="button">提交</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 1. 移动端导航折叠 */
+  var menuBtn = document.getElementById('menuBtn');
+  var mainNav = document.getElementById('mainNav');
+  menuBtn.addEventListener('click', function(){
+    var expanded = menuBtn.getAttribute('aria-expanded') === 'true';
+    menuBtn.setAttribute('aria-expanded', String(!expanded));
+    mainNav.classList.toggle('open');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+      Array.prototype.forEach.call(mainNav.querySelectorAll('a'), function(a){ a.classList.remove('active'); });
+      e.target.classList.add('active');
+    }
+  });
+
+  /* 2. 标签筛选 + 搜索过滤 */
+  var tagFilter = document.getElementById('tagFilter');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var statusLine = document.getElementById('statusLine');
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var currentTag = 'all';
+  var currentQuery = '';
+
+  function filterCards(){
+    var shown = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag') || '';
+      var kw = (card.getAttribute('data-keyword') || '') + ' ' + (card.textContent || '');
+      var tagOk = (currentTag === 'all') || tag === currentTag;
+      var qOk = !currentQuery || kw.toLowerCase().indexOf(currentQuery.toLowerCase()) !== -1;
+      var ok = tagOk && qOk;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+
+    var old = document.getElementById('emptyNote');
+    if(old) old.parentNode.removeChild(old);
+    if(shown === 0){
+      var note = document.createElement('div');
+      note.id = 'emptyNote';
+      note.className = 'empty-note';
+      note.innerHTML = '没有找到符合“' + (currentQuery || currentTag) + '”的漫画78作品，换个关键词或切换标签试试。';
+      document.getElementById('cardGrid').appendChild(note);
+    }
+    statusLine.innerHTML = '当前展示 <strong>' + shown + '</strong> 部漫画78推荐作品';
+  }
+
+  tagFilter.addEventListener('click', function(e){
+    var btn = e.target.closest('.tag-btn');
+    if(!btn) return;
+    Array.prototype.forEach.call(tagFilter.querySelectorAll('.tag-btn'), function(b){
+      b.classList.remove('active');
+      b.setAttribute('aria-selected','false');
+    });
+    btn.classList.add('active');
+    btn.setAttribute('aria-selected','true');
+    currentTag = btn.getAttribute('data-tag');
+    filterCards();
+  });
+
+  function doSearch(){
+    currentQuery = searchInput.value.trim();
+    filterCards();
+    if(currentQuery){
+      showToast('已在漫画78中筛选“' + currentQuery + '”');
+    }
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('input', function(){
+    currentQuery = searchInput.value.trim();
+    filterCards();
+  });
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+
+  /* 3. 点赞与收藏状态 */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var liked = likeBtn.classList.toggle('liked');
+      var base = parseInt(likeBtn.getAttribute('data-count'), 10) || 0;
+      if(liked){
+        likeBtn.textContent = '♥ ' + (base + 1);
+        likeBtn.setAttribute('data-count', String(base + 1));
+        showToast('已为这部漫画78作品点赞');
+      } else {
+        likeBtn.textContent = '♡ ' + base;
+        likeBtn.setAttribute('data-count', String(base - 1));
+        showToast('已取消点赞');
+      }
+      return;
+    }
+    var saveBtn = e.target.closest('.save-btn');
+    if(saveBtn){
+      var saved = saveBtn.classList.toggle('saved');
+      saveBtn.textContent = saved ? '✓ 已收藏' : '＋ 收藏';
+      showToast(saved ? '已加入漫画78收藏夹' : '已移出收藏夹');
+      return;
+    }
+  });
+
+  /* 4. 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('漫画78页面链接已复制');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制链接');
+    }
+  });
+
+  /* 5. FAQ 展开折叠 */
+  var faqList = document.getElementById('faqList');
+  faqList.addEventListener('click', function(e){
+    var q = e.target.closest('.faq-q');
+    if(!q) return;
+    var item = q.parentNode;
+    var ans = item.querySelector('.faq-a');
+    var isOpen = item.classList.contains('open');
+    Array.prototype.forEach.call(faqList.querySelectorAll('.faq-item'), function(el){
+      el.classList.remove('open');
+      el.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      el.querySelector('.faq-a').style.maxHeight = '0px';
+    });
+    if(!isOpen){
+      item.classList.add('open');
+      q.setAttribute('aria-expanded','true');
+      ans.style.maxHeight = ans.scrollHeight + 'px';
+      showToast('已展开漫画78常见问题');
+    }
+  });
+
+  /* 6. 弹窗：投稿 / 反馈 */
+  var modalMask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalDesc = document.getElementById('modalDesc');
+  var modalFields = document.getElementById('modalFields');
+  var modalSubmit = document.getElementById('modalSubmit');
+  var modalCancel = document.getElementById('modalCancel');
+  var modalMode = 'submit';
+
+  function openModal(mode){
+    modalMode = mode;
+    if(mode === 'submit'){
+      modalTitle.textContent = '向漫画78 推荐作品';
+      modalDesc.textContent = '填写作品名称与推荐理由，编辑部会定期查看漫画78的候选书架。';
+      modalFields.innerHTML = '<input type="text" id="fTitle" placeholder="作品名称" aria-label="作品名称">'
+        + '<textarea id="fReason" rows="4" placeholder="推荐理由（题材、看点等）" aria-label="推荐理由"></textarea>';
+      modalSubmit.textContent = '提交推荐';
+    } else {
+      modalTitle.textContent = '反馈漫画78 问题';
+      modalDesc.textContent = '描述你遇到的问题，例如筛选异常、内容错误或链接失效。';
+      modalFields.innerHTML = '<input type="text" id="fTitle" placeholder="问题类型，如：页面异常" aria-label="问题类型">'
+        + '<textarea id="fReason" rows="4" placeholder="详细描述问题情况" aria-label="问题描述"></textarea>';
+      modalSubmit.textContent = '发送反馈';
+    }
+    modalMask.classList.add('show');
+    var first = modalFields.querySelector('input');
+    if(first) first.focus();
+  }
+  function closeModal(){ modalMask.classList.remove('show'); }
+
+  document.getElementById('submitBtn').addEventListener('click', function(){ openModal('submit'); });
+  document.getElementById('reportBtn').addEventListener('click', function(){ openModal('report'); });
+  modalCancel.addEventListener('click', closeModal);
+  modalMask.addEventListener('click', function(e){ if(e.target === modalMask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+  modalSubmit.addEventListener('click', function(){
+    var t = modalFields.querySelector('input');
+    var r = modalFields.querySelector('textarea');
+    if(!t || !t.value.trim()){
+      showToast('请先填写标题信息');
+      return;
+    }
+    var text = r ? r.value.trim() : '';
+    closeModal();
+    showToast(modalMode === 'submit' ? '推荐已提交，感谢支持漫画78' : '反馈已收到，我们会尽快处理');
+  });
+
+  /* 7. 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.pageYOffset > 420) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 8. 导航高亮（滚动监听） */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){
+    return document.querySelector(a.getAttribute('href'));
+  }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          var id = '#' + en.target.id;
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+})();
+</script>
+
+</body>
+</html>
